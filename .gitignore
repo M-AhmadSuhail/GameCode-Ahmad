@@ -1,0 +1,9 @@
+﻿node_modules/
+**/node_modules/
+**/dist/
+**/cache/
+**/tmp/
+**/__pycache__/
+*.zip
+*.exe
+01_Installer/installed/

@@ -1,0 +1,6 @@
+﻿graphifyy
+rich
+typer
+pydantic
+python-dotenv
+pyyaml
